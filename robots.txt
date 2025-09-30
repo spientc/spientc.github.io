@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://spientc.github.io/zJa/sitemap.txt
